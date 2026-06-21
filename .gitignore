@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SUMO runtime/generated outputs
+Bamenda/results/
+Bamenda/*.out
+Bamenda/*.err
+Bamenda/*.pid
+
+# Temporary and logs
+*.log
+*.tmp

@@ -1,0 +1,42 @@
+<additional>
+    <poi id="landmark_hospital_roundabout" x="7880.468" y="2998.461" color="0,160,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Hospital roundabout"/>
+        <param key="nearest_junction" value="5763541811"/>
+        <param key="nearest_tls" value="5763541811"/>
+    </poi>
+    <poi id="landmark_food_market_road" x="8001.433" y="3345.703" color="0,160,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Food market road"/>
+        <param key="nearest_junction" value=":4056359872_15_0"/>
+        <param key="nearest_tls" value="4056359872"/>
+    </poi>
+    <poi id="landmark_city_chemist_roundabout" x="8401.706" y="3794.496" color="0,160,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="City chemist roundabout"/>
+        <param key="nearest_junction" value="1088185715"/>
+        <param key="nearest_tls" value="1088185715"/>
+    </poi>
+    <poi id="landmark_finance_junction" x="10110.813" y="3565.341" color="220,120,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Finance junction"/>
+        <param key="nearest_junction" value="3296784680"/>
+        <param key="nearest_tls" value="3296784706"/>
+    </poi>
+    <poi id="landmark_commercial_avenue" x="8373.511" y="3112.43" color="0,160,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Commercial avenue"/>
+        <param key="nearest_junction" value="3294833085"/>
+        <param key="nearest_tls" value="3294833085"/>
+    </poi>
+    <poi id="landmark_savannah_junction" x="8453.17" y="2672.208" color="220,120,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Savannah junction"/>
+        <param key="nearest_junction" value="1082838512"/>
+        <param key="nearest_tls" value="4451625401"/>
+    </poi>
+    <poi id="landmark_ngeng_junction" x="9518.614" y="3771.564" color="220,120,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Ngeng junction"/>
+        <param key="nearest_junction" value="3296784837"/>
+        <param key="nearest_tls" value="3749926828"/>
+    </poi>
+    <poi id="landmark_vetinary_junction" x="9287.048" y="3428.602" color="220,120,0" type="landmark" layer="100" width="2" height="2">
+        <param key="name" value="Vetinary junction"/>
+        <param key="nearest_junction" value="2925747694"/>
+        <param key="nearest_tls" value="3295004874"/>
+    </poi>
+</additional>
